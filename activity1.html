@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleHub</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6fc;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: #252d40;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar h2 {
+            font-size: 22px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .navbar a:hover {
+            color: #ff668b;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+            background-color: #eaf0ff;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #252d40;
+        }
+
+        .hero p {
+            font-size: 16px;
+            margin-bottom: 25px;
+            color: #666;
+        }
+
+        .hero button {
+            background-color: #252d40;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .hero button:hover {
+            background-color: #ff668b;
+        }
+
+        /* Moving Sale Banner */
+        .sale {
+            background-color: #d94b78;
+            color: white;
+            padding: 20px;
+            margin-top: 15px;
+            overflow: hidden;
+            white-space: nowrap;
+            text-align: center;
+        }
+
+        .sale p {
+            font-size: 22px;
+            font-weight: bold;
+            display: inline-block;
+            animation: moveSale 8s linear infinite;
+        }
+
+        @keyframes moveSale {
+            0% {
+                transform: translateX(100vw);
+            }
+
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .navbar a {
+                margin: 8px;
+            }
+
+            .hero h1 {
+                font-size: 26px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="navbar">
+
+        <h2>StyleHub</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <h1>Welcome to StyleHub</h1>
+
+        <p>
+            Discover the latest fashion trends and upgrade your style
+            with our exclusive collection.
+        </p>
+
+        <button>Explore Collection</button>
+
+    </section>
+
+    <!-- Sale Banner -->
+    <div class="sale">
+
+        <p>MEGA SALE - 50% OFF</p>
+
+    </div>
+
+</body>
+</html>
+
